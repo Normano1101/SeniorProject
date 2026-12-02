@@ -54,6 +54,7 @@ public class Tower : MonoBehaviour
 
         if (currentHealth <= 0)
         {
+            SoundManager.Play(Sfx.TowerDestroyed);
             Destroy(gameObject);
         }
     }
@@ -213,6 +214,8 @@ public class Tower : MonoBehaviour
                     splashRadius
                 );
             }
+
+            SoundManager.PlayTowerShot(towerType);
         }
 
         attackTimer = 1f / Mathf.Max(0.1f, attackSpeed);

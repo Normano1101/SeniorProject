@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
             return;
 
         gameIsOver = true;
+        SoundManager.Play(Sfx.GameOver);
 
         PauseMenu pauseManager =
             FindAnyObjectByType<PauseMenu>();

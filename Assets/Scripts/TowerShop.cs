@@ -563,9 +563,11 @@ public class TowerShop : MonoBehaviour
             out string reason))
         {
             message = reason;
+            SoundManager.Play(Sfx.Error);
             return;
         }
 
+        SoundManager.Play(Sfx.TowerPlace);
         message =
             "Tower placed. Select another or keep building.";
     }
