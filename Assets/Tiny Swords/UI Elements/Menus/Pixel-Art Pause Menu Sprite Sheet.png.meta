@@ -1,0 +1,589 @@
+fileFormatVersion: 2
+guid: 6be0eb79399b9db4dbad564aad852292
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2347261470051761789
+    second: Pixel-Art Pause Menu Sprite Sheet_0
+  - first:
+      213: -6379388956733199422
+    second: Pixel-Art Pause Menu Sprite Sheet_1
+  - first:
+      213: -5285318031361658751
+    second: Pixel-Art Pause Menu Sprite Sheet_2
+  - first:
+      213: 7638527441264494260
+    second: Pixel-Art Pause Menu Sprite Sheet_3
+  - first:
+      213: 2646827247973388648
+    second: Pixel-Art Pause Menu Sprite Sheet_4
+  - first:
+      213: 6066089836833183598
+    second: Pixel-Art Pause Menu Sprite Sheet_5
+  - first:
+      213: 8549846116780414916
+    second: Pixel-Art Pause Menu Sprite Sheet_6
+  - first:
+      213: -7976834794698867577
+    second: Pixel-Art Pause Menu Sprite Sheet_7
+  - first:
+      213: -2925005779416308999
+    second: Pixel-Art Pause Menu Sprite Sheet_8
+  - first:
+      213: 2667879456575665439
+    second: Pixel-Art Pause Menu Sprite Sheet_9
+  - first:
+      213: -5685491213683603784
+    second: Pixel-Art Pause Menu Sprite Sheet_10
+  - first:
+      213: -9088261188826982980
+    second: Pixel-Art Pause Menu Sprite Sheet_11
+  - first:
+      213: 801915149280454732
+    second: Pixel-Art Pause Menu Sprite Sheet_12
+  - first:
+      213: -7205490700190107370
+    second: Pixel-Art Pause Menu Sprite Sheet_13
+  - first:
+      213: -7986806242773947677
+    second: Pixel-Art Pause Menu Sprite Sheet_14
+  - first:
+      213: -134236475764604137
+    second: Pixel-Art Pause Menu Sprite Sheet_15
+  - first:
+      213: -2664042914358179887
+    second: Pixel-Art Pause Menu Sprite Sheet_16
+  - first:
+      213: -4450990699460328034
+    second: Pixel-Art Pause Menu Sprite Sheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Pause Menu Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 214
+        width: 438
+        height: 680
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3818a9a112adc6fd0800000000000000
+      internalID: -2347261470051761789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart-Normal
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 635
+        width: 342
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2ed51b8bd777a0800000000000000
+      internalID: -6379388956733199422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Resume-Normal
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 771
+        width: 345
+        height: 104
+      alignment: 9
+      pivot: {x: 0.51237345, y: 0.50000405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180b8b7d047c6a6b0800000000000000
+      internalID: -5285318031361658751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Save-Normal
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 513
+        width: 342
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6c4a7bc30810a60800000000000000
+      internalID: 7638527441264494260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Load-Normal
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 388
+        width: 342
+        height: 105
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44782025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8615749cb5b6bb420800000000000000
+      internalID: 2646827247973388648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main-Normal
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 261
+        width: 346
+        height: 105
+      alignment: 9
+      pivot: {x: 0.5480127, y: 0.45199463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e679c0c21941f2450800000000000000
+      internalID: 6066089836833183598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Resume-Hover
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 770
+        width: 343
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c713f28eb727a670800000000000000
+      internalID: 8549846116780414916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Save-Hover
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 508
+        width: 344
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c7ffd64079c4190800000000000000
+      internalID: -7976834794698867577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart-Hover
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 631
+        width: 343
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44285074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f22defadba4867d0800000000000000
+      internalID: -2925005779416308999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart-Pressed
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 635
+        width: 347
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1531c01b36360520800000000000000
+      internalID: 2667879456575665439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main-Pressed
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 252
+        width: 353
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6c8ca3dd31911b0800000000000000
+      internalID: -5685491213683603784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Pause Menu Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 962
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb59ff5b99200e180800000000000000
+      internalID: -9088261188826982980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Load-Pressed
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 383
+        width: 355
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48addc5499f02b00800000000000000
+      internalID: 801915149280454732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Resume-Pressed
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 769
+        width: 342
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619b9ce6264f00c90800000000000000
+      internalID: -7205490700190107370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Load-Hover
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 379
+        width: 344
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea2691c90a292190800000000000000
+      internalID: -7986806242773947677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Save-Pressed
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 505
+        width: 349
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7138622f2a8132ef0800000000000000
+      internalID: -134236475764604137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Pause Menu Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 944
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7c847851b670bd0800000000000000
+      internalID: -2664042914358179887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main-Hover
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 251
+        width: 344
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95891c8a87ea32c0800000000000000
+      internalID: -4450990699460328034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 350c6a25c98864d4faa8f3d04dc2be59
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Load-Hover: -7986806242773947677
+      Load-Normal: 2646827247973388648
+      Load-Pressed: 801915149280454732
+      Main-Hover: -4450990699460328034
+      Main-Normal: 6066089836833183598
+      Main-Pressed: -5685491213683603784
+      Pixel-Art Pause Menu Sprite Sheet_0: -2347261470051761789
+      Pixel-Art Pause Menu Sprite Sheet_11: -9088261188826982980
+      Pixel-Art Pause Menu Sprite Sheet_16: -2664042914358179887
+      Restart-Hover: -2925005779416308999
+      Restart-Normal: -6379388956733199422
+      Restart-Pressed: 2667879456575665439
+      Resume-Hover: 8549846116780414916
+      Resume-Normal: -5285318031361658751
+      Resume-Pressed: -7205490700190107370
+      Save-Hover: -7976834794698867577
+      Save-Normal: 7638527441264494260
+      Save-Pressed: -134236475764604137
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

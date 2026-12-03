@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: 9bfe58fab968e0a40b1fe206fb914828
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1307734441754811639
+    second: Pixel Art Health Bars_0
+  - first:
+      213: 2200071755457259606
+    second: Pixel Art Health Bars_1
+  - first:
+      213: 7429217348442349545
+    second: Pixel Art Health Bars_2
+  - first:
+      213: 5956631016962942319
+    second: Pixel Art Health Bars_3
+  - first:
+      213: 5837624082846713006
+    second: Pixel Art Health Bars_4
+  - first:
+      213: -5528002715189139116
+    second: Pixel Art Health Bars_5
+  - first:
+      213: -441088126440055994
+    second: Pixel Art Health Bars_6
+  - first:
+      213: 4586620103977421992
+    second: Pixel Art Health Bars_7
+  - first:
+      213: -6930100571083071475
+    second: Pixel Art Health Bars_8
+  - first:
+      213: -3377859275291775308
+    second: Pixel Art Health Bars_9
+  - first:
+      213: -6396711400932434886
+    second: Pixel Art Health Bars_10
+  - first:
+      213: 5743375144696266758
+    second: Pixel Art Health Bars_11
+  - first:
+      213: -8496244462579497291
+    second: Pixel Art Health Bars_12
+  - first:
+      213: -6449413297901932375
+    second: Pixel Art Health Bars_13
+  - first:
+      213: 2629283410380014230
+    second: Pixel Art Health Bars_14
+  - first:
+      213: 9186280969209445703
+    second: Pixel Art Health Bars_15
+  - first:
+      213: 7592811702563440147
+    second: Pixel Art Health Bars_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bar
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 280
+        width: 2058
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90329a2347ef9dde0800000000000000
+      internalID: -1307734441754811639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_1
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 659
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6586668ea99388e10800000000000000
+      internalID: 2200071755457259606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_2
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 690
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef531511d1e91760800000000000000
+      internalID: 7429217348442349545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_3
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 691
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f656620b9543aa250800000000000000
+      internalID: 5956631016962942319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_4
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 675
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4085e9c28630150800000000000000
+      internalID: 5837624082846713006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_5
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 264
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459a1c3b1d69843b0800000000000000
+      internalID: -5528002715189139116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_6
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 254
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bd5ec9fa0f0e9f0800000000000000
+      internalID: -441088126440055994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_7
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 254
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac4d310fa2f6af30800000000000000
+      internalID: 4586620103977421992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_8
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 254
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00acd27f3653df90800000000000000
+      internalID: -6930100571083071475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_9
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 225
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bea9f2c2ee6f11d0800000000000000
+      internalID: -3377859275291775308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 235
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c1bb04fd05a37a0800000000000000
+      internalID: -6396711400932434886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_11
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 226
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600cd6fa34194bf40800000000000000
+      internalID: 5743375144696266758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_12
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 226
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6c1132da6471a80800000000000000
+      internalID: -8496244462579497291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 23
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0ffd8a6c41f76a0800000000000000
+      internalID: -6449413297901932375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 49
+        width: 1925
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6924789c4571d7420800000000000000
+      internalID: 2629283410380014230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_15
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 25
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74df8a8ded93c7f70800000000000000
+      internalID: 9186280969209445703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Health Bars_16
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 23
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31609b9d3061f5960800000000000000
+      internalID: 7592811702563440147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d7368ab2cc3cd9244b6f0dd99aa15d40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bar: -1307734441754811639
+      Health: 2629283410380014230
+      Pixel Art Health Bars_1: 2200071755457259606
+      Pixel Art Health Bars_10: -6396711400932434886
+      Pixel Art Health Bars_11: 5743375144696266758
+      Pixel Art Health Bars_12: -8496244462579497291
+      Pixel Art Health Bars_13: -6449413297901932375
+      Pixel Art Health Bars_15: 9186280969209445703
+      Pixel Art Health Bars_16: 7592811702563440147
+      Pixel Art Health Bars_2: 7429217348442349545
+      Pixel Art Health Bars_3: 5956631016962942319
+      Pixel Art Health Bars_4: 5837624082846713006
+      Pixel Art Health Bars_5: -5528002715189139116
+      Pixel Art Health Bars_6: -441088126440055994
+      Pixel Art Health Bars_7: 4586620103977421992
+      Pixel Art Health Bars_8: -6930100571083071475
+      Pixel Art Health Bars_9: -3377859275291775308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
