@@ -150,6 +150,7 @@ public class WaveManager : MonoBehaviour
         }
 
         Debug.Log("Starting wave: " + currentWave);
+        SoundManager.Play(Sfx.WaveStart);
 
         waveCoroutine = StartCoroutine(SpawnCurrentWave());
     }
@@ -214,6 +215,7 @@ public class WaveManager : MonoBehaviour
         {
             int before = CurrencyManager.Instance.CurrentCurrency;
             CurrencyManager.Instance.AddCurrency(earlyStartBonus);
+            SoundManager.Play(Sfx.Coin);
             Debug.Log("[EarlyStart] Currency before: $" + before);
             Debug.Log("[EarlyStart] Bonus awarded: $" + earlyStartBonus);
             Debug.Log("[EarlyStart] Currency after: $" + CurrencyManager.Instance.CurrentCurrency);
@@ -324,6 +326,7 @@ public class WaveManager : MonoBehaviour
         if (!isSpawning && enemiesRemaining == 0 && !isIntermission)
         {
             Debug.Log("Wave " + currentWave + " complete!");
+            SoundManager.Play(Sfx.WaveComplete);
             EvaluateDifficulty();
             isIntermission = true;
             intermissionRemaining = intermissionDuration;

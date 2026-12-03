@@ -54,6 +54,7 @@ public class Tower : MonoBehaviour
 
         if (currentHealth <= 0)
         {
+            SoundManager.Play(Sfx.TowerDestroyed);
             Destroy(gameObject);
         }
     }
@@ -194,23 +195,6 @@ public class Tower : MonoBehaviour
             return;
         }
 
-        Enemy targetEnemy =
-            closestEnemy.GetComponent<Enemy>();
-
-        if (targetEnemy != null)
-        {
-            if (splashRadius > 0f)
-            {
-                DamageEnemiesAround(
-                    closestEnemy.transform.position
-                );
-            }
-            else
-            {
-                targetEnemy.TakeDamage(damage);
-            }
-        }
-
         if (projectilePrefab != null)
         {
             GameObject projectile = Instantiate(
@@ -225,9 +209,13 @@ public class Tower : MonoBehaviour
             if (projectileScript != null)
             {
                 projectileScript.SetTarget(
-                    closestEnemy.transform
+                    closestEnemy.transform,
+                    damage,
+                    splashRadius
                 );
             }
+
+            SoundManager.PlayTowerShot(towerType);
         }
 
         attackTimer = 1f / Mathf.Max(0.1f, attackSpeed);

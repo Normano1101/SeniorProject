@@ -341,6 +341,8 @@ public class Enemy : MonoBehaviour
 
         hasBeenRemoved = true;
 
+        SoundManager.Play(wasKilled ? Sfx.EnemyDeath : Sfx.BaseHit);
+
         if (wasKilled && CurrencyManager.Instance != null)
             CurrencyManager.Instance.AddCurrency(currencyReward);
 

@@ -5544,6 +5544,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemyPrefab: {fileID: 6051342193424275891, guid: ba0a8bba0909442c48bd5dd9903d5d75, type: 3}
+  blackEnemyPrefab: {fileID: 3322073909965316914, guid: 1dd15fb51262c42b4aa4798b11416216, type: 3}
   pathManager: {fileID: 100202477}
   waveManager: {fileID: 388960844}
   spawnInterval: 2
