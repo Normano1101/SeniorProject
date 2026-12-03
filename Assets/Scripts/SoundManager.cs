@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 // Plays the game's sound effects.
 //
@@ -13,6 +14,10 @@ using UnityEngine;
 // Usage from any script:
 //   SoundManager.Play(Sfx.EnemyDeath);
 //   SoundManager.PlayTowerShot(towerType);
+//
+// Background music (Assets/Resources/Audio/music_gameplay.wav) starts
+// automatically in any scene that has a WaveManager (the gameplay map),
+// stops in other scenes (the main menu) and fades out on game over.
 public enum Sfx
 {
     ShootDart,
@@ -89,6 +94,13 @@ public class SoundManager : MonoBehaviour
     // Off: Dart uses shoot_dart (crossbow) and Rapid uses shoot_rapid (bow).
     public bool allTowersUseCannonSound = true;
 
+    [Header("Music")]
+    [Range(0f, 1f)] public float musicVolume = 0.35f;
+    public bool musicMuted = false;
+
+    private const string GameplayMusicFile = "music_gameplay";
+    private const float MusicFadeOutSeconds = 1.5f;
+
     private const int SourceCount = 10;
 
     private static SoundManager instance;
@@ -99,6 +111,10 @@ public class SoundManager : MonoBehaviour
     private readonly HashSet<Sfx> warnedMissing = new HashSet<Sfx>();
     private AudioSource[] sources;
     private int nextSource;
+
+    private AudioSource musicSource;
+    private AudioClip gameplayMusic;
+    private bool musicFadingOut;
 
     public static SoundManager Instance
     {
@@ -145,6 +161,83 @@ public class SoundManager : MonoBehaviour
         }
     }
 
+    // Runs before the first scene loads, so music also starts when you
+    // press Play directly in the Map1 scene.
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void RegisterSceneHook()
+    {
+        applicationQuitting = false;
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    // Gameplay scenes have a WaveManager; the main menu does not.
+    private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (FindAnyObjectByType<WaveManager>() != null)
+        {
+            SoundManager manager = Instance;
+            if (manager != null)
+            {
+                manager.PlayGameplayMusic();
+            }
+        }
+        else if (instance != null)
+        {
+            instance.StopMusic();
+        }
+    }
+
+    private void PlayGameplayMusic()
+    {
+        if (gameplayMusic == null)
+        {
+            return;
+        }
+
+        musicFadingOut = false;
+        musicSource.volume = musicMuted ? 0f : musicVolume * masterVolume;
+
+        // Keep playing (don't restart) if it's already on.
+        if (musicSource.isPlaying && musicSource.clip == gameplayMusic)
+        {
+            return;
+        }
+
+        musicSource.clip = gameplayMusic;
+        musicSource.Play();
+    }
+
+    private void StopMusic()
+    {
+        musicFadingOut = false;
+        musicSource.Stop();
+    }
+
+    private void Update()
+    {
+        if (musicSource == null || !musicSource.isPlaying)
+        {
+            return;
+        }
+
+        if (musicFadingOut)
+        {
+            // Unscaled: game over sets timeScale to 0.
+            float step = musicVolume * masterVolume * Time.unscaledDeltaTime / MusicFadeOutSeconds;
+            musicSource.volume = Mathf.Max(0f, musicSource.volume - step);
+            if (musicSource.volume <= 0f)
+            {
+                StopMusic();
+            }
+        }
+        else
+        {
+            // Follow Inspector changes to volume / mute while playing.
+            musicSource.volume = (musicMuted || muted) ? 0f : musicVolume * masterVolume;
+        }
+    }
+
     private void Awake()
     {
         if (instance != null && instance != this)
@@ -165,6 +258,12 @@ public class SoundManager : MonoBehaviour
             source.spatialBlend = 0f; // 2D sound
             sources[i] = source;
         }
+
+        musicSource = gameObject.AddComponent<AudioSource>();
+        musicSource.playOnAwake = false;
+        musicSource.loop = true;
+        musicSource.spatialBlend = 0f;
+        musicSource.ignoreListenerPause = true;
 
         LoadClips();
     }
@@ -196,10 +295,22 @@ public class SoundManager : MonoBehaviour
         }
 
         Debug.Log("[Sound] Loaded " + loaded + "/" + FileNames.Count + " sound effects");
+
+        gameplayMusic = Resources.Load<AudioClip>("Audio/" + GameplayMusicFile);
+        if (gameplayMusic == null)
+        {
+            Debug.LogWarning("[Sound] Missing Assets/Resources/Audio/" + GameplayMusicFile + " - no background music");
+        }
     }
 
     private void PlaySound(Sfx sound)
     {
+        // Fade the music out so the game over drums are heard clearly.
+        if (sound == Sfx.GameOver && musicSource.isPlaying)
+        {
+            musicFadingOut = true;
+        }
+
         if (muted || masterVolume <= 0f)
         {
             return;
