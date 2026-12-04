@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: ea7e3a4062f0a6a479ba4d7c43181eaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3685464932395698679
+    second: Pixel Art Tower Defense UI Sprite Sheet_0
+  - first:
+      213: 3763146929719589692
+    second: Pixel Art Tower Defense UI Sprite Sheet_1
+  - first:
+      213: 5844303861840038993
+    second: Pixel Art Tower Defense UI Sprite Sheet_2
+  - first:
+      213: 2265684104468027436
+    second: Pixel Art Tower Defense UI Sprite Sheet_3
+  - first:
+      213: -519691447222801690
+    second: Pixel Art Tower Defense UI Sprite Sheet_4
+  - first:
+      213: 2890461818474451967
+    second: Pixel Art Tower Defense UI Sprite Sheet_5
+  - first:
+      213: -7013430268257369234
+    second: Pixel Art Tower Defense UI Sprite Sheet_6
+  - first:
+      213: 5942769141713656717
+    second: Pixel Art Tower Defense UI Sprite Sheet_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sidebar-Background
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 502
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9063560ab299adcc0800000000000000
+      internalID: -3685464932395698679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Section-Banner
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 712
+        width: 646
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bb98fc132693430800000000000000
+      internalID: 3763146929719589692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health-Bar
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 354
+        width: 644
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c4b6cd5632b1150800000000000000
+      internalID: 5844303861840038993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coin-Icon
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 202
+        width: 147
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28d01c50b3517f10800000000000000
+      internalID: 2265684104468027436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TowerButton-Normal
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 688
+        width: 587
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eae977d16fa9c8f0800000000000000
+      internalID: -519691447222801690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TowerButton-Disabled
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 123
+        width: 585
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3dff6a5bbfc1820800000000000000
+      internalID: 2890461818474451967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cancel-Icon
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 195
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e630c8b645a4bae90800000000000000
+      internalID: -7013430268257369234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lock-Icon
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 195
+        width: 141
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bdef95c05f87250800000000000000
+      internalID: 5942769141713656717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TowerButton-Hover
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 502
+        width: 593
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746e3a7c53a009c42a0f3725c9034244
+      internalID: 25541624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Info-Panel
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 487
+        width: 643
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9c2155715f3bd448b3207670b69171
+      internalID: -262305674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TowerButton-Selected
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 313
+        width: 591
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70381046af826cf44a2317fb7c563982
+      internalID: -1159695438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 16
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec51463ced81d054887fdea253943afe
+      internalID: -1955670475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Check-Icon
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 195
+        width: 136
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b82648cf599714094fdeb4a7a3541d
+      internalID: -1223376592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 21
+        width: 89
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f15890505c19304da28b045a63b0731
+      internalID: 1036154271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 23
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07552ad5141a2fd4c9110ca45dfc699c
+      internalID: 335804408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 31
+        width: 188
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff250cf9234a804ea1add95ae6fa1f8
+      internalID: 162992619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 34
+        width: 187
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8426e8d268ed74893aea4d36ada822
+      internalID: -1352441103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 39
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a426d5a195693ee43bc34312e18d365a
+      internalID: -645157918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Tower Defense UI Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 20
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a4bd683fa946e4439dd5ed4bcf28653
+      internalID: -1924881011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c12deb63f389fb242bb1f922ad36e351
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Cancel-Icon: -7013430268257369234
+      Check-Icon: -1223376592
+      Coin-Icon: 2265684104468027436
+      Health-Bar: 5844303861840038993
+      Info-Panel: -262305674
+      Lock-Icon: 5942769141713656717
+      Pixel Art Tower Defense UI Sprite Sheet_11: -1955670475
+      Pixel Art Tower Defense UI Sprite Sheet_13: 1036154271
+      Pixel Art Tower Defense UI Sprite Sheet_14: 335804408
+      Pixel Art Tower Defense UI Sprite Sheet_15: 162992619
+      Pixel Art Tower Defense UI Sprite Sheet_16: -1352441103
+      Pixel Art Tower Defense UI Sprite Sheet_17: -645157918
+      Pixel Art Tower Defense UI Sprite Sheet_18: -1924881011
+      Section-Banner: 3763146929719589692
+      Sidebar-Background: -3685464932395698679
+      TowerButton-Disabled: 2890461818474451967
+      TowerButton-Hover: 25541624
+      TowerButton-Normal: -519691447222801690
+      TowerButton-Selected: -1159695438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
