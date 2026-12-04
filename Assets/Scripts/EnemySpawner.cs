@@ -11,6 +11,7 @@ public class EnemySpawner : MonoBehaviour
     public WaveManager waveManager;
 
     public float spawnInterval = 2f;
+    public float firstWaveSpawnInterval = 3f;
     public int enemiesToSpawn = 10;
     public int enemiesSpawned = 0;
 
@@ -73,7 +74,11 @@ public class EnemySpawner : MonoBehaviour
 
             enemiesSpawned++;
 
-            yield return new WaitForSeconds(spawnInterval);
+            float interval = waveManager.currentWave == 1
+                ? firstWaveSpawnInterval
+                : spawnInterval;
+
+            yield return new WaitForSeconds(interval);
         }
     }
 
