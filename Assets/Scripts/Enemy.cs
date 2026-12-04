@@ -23,7 +23,7 @@ public enum EnemyKind
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] private int currencyReward = 12;
+    [SerializeField] private int currencyReward = 30;
 
     public int health = 50;
     public float moveSpeed = 1f;
@@ -84,7 +84,7 @@ public class Enemy : MonoBehaviour
                 health = 55 + waveBonus * 12;
                 moveSpeed = 1.7f;
                 baseDamage = 8;
-                currencyReward = 10 + Mathf.Min(waveBonus, 5);
+                currencyReward = 40;
 
                 if (spriteRenderer != null)
                     spriteRenderer.color = new Color(0.55f, 1f, 0.45f);
@@ -94,7 +94,7 @@ public class Enemy : MonoBehaviour
                 health = 220 + waveBonus * 45;
                 moveSpeed = 0.55f;
                 baseDamage = 20;
-                currencyReward = 24 + waveBonus * 2;
+                currencyReward = 50;
 
                 if (spriteRenderer != null)
                     spriteRenderer.color = new Color(0.75f, 0.65f, 1f);
@@ -105,7 +105,7 @@ public class Enemy : MonoBehaviour
                 moveSpeed = 0.8f;
                 baseDamage = 10;
                 towerDamage = 10 + waveBonus * 2;
-                currencyReward = 18 + waveBonus;
+                currencyReward = 45;
 
                 if (spriteRenderer != null)
                     spriteRenderer.color = new Color(1f, 0.35f, 0.25f);
@@ -116,7 +116,7 @@ public class Enemy : MonoBehaviour
                 health = 100 + waveBonus * 20;
                 moveSpeed = 1f;
                 baseDamage = 10;
-                currencyReward = 12 + waveBonus;
+                currencyReward = 30;
 
                 if (spriteRenderer != null)
                     spriteRenderer.color = Color.white;
