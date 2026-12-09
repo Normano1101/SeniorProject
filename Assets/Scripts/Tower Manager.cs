@@ -1,3 +1,4 @@
+
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -52,12 +53,34 @@ public class TowerManager : MonoBehaviour
             return false;
         }
 
+        // Prevent towers from being placed on the enemy path
         if (pathManager.IsPathPosition(position))
         {
             reason = "Towers cannot be placed on the path.";
             return false;
         }
 
+        // NEW: Get the Obstacles layer so we only detect obstacles
+        int obstacleMask = LayerMask.GetMask("Obstacles");
+
+        // NEW: Check if the tower placement area overlaps
+        // with an obstacle's Collider2D
+        Collider2D obstacle = Physics2D.OverlapBox(
+            position,
+            new Vector2(0.9f, 0.9f),
+            0f,
+            obstacleMask
+        );
+
+        // NEW: Reject placement if an obstacle is detected
+        // This also allows the placement marker to show red
+        if (obstacle != null)
+        {
+            reason = "Towers cannot be placed on obstacles.";
+            return false;
+        }
+
+        // Prevent towers from being placed on existing towers
         foreach (GameObject towerObject in placedTowers)
         {
             if (towerObject != null &&
@@ -74,6 +97,8 @@ public class TowerManager : MonoBehaviour
 
     public bool TryPlaceTower(TowerKind kind, Vector3 position, out string reason)
     {
+        // Validate placement before creating the tower or spending currency.
+        // This now also checks for obstacles.
         if (!CanPlaceAt(position, out reason))
         {
             return false;
